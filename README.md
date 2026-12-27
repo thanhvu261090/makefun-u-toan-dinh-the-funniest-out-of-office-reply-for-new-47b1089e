@@ -19,6 +19,12 @@ One sentence, one line: a genuine holiday auto-reply whose joke lands on
 the resolutions we all break within the week — starting, of course, with
 the one about replying to email on time.
 
+## Finisher note
+
+The auto-reply is itself the first broken resolution: it promises
+prompt answers while announcing a holiday from answering at all.
+Entry line unchanged.
+
 ## Run
 
 ```bash

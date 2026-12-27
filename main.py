@@ -4,6 +4,10 @@
 Writes the one-sentence out-of-office reply to entry.txt inside
 MAKEFUN_OUTPUT_DIR (default /output) and prints the same line.
 Standard library only, fully deterministic.
+
+Finisher note: the reply is itself the first broken resolution —
+promising prompt answers by auto-reply, then blaming the holiday.
+Entry line unchanged.
 """
 
 import os
